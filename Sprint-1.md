@@ -10,7 +10,7 @@
 * Se trabajó en decidir la estética del proyecto: fuentes a utilizar, paleta de colores y logo
 * Se trabajó en los distintos componentes de la parte del proyecto que corresponde a Angular
 
-##11/05
+## 11/05
 * Se trabajo en BackEnd
 * Se continuó trabajando en los distintos componentes de la parte del proyecto que corresponde a Angular
 * Se evacuaron dudas
