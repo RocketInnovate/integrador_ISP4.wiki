@@ -2,4 +2,4 @@
 
 ## Testing Manual - Web *[Link](https://docs.google.com/spreadsheets/d/1dxzU0cDfXaUJDp5FUIsgmxNQyAUuTs7v/edit?usp=sharing&ouid=113191366002645931495&rtpof=true&sd=true)
 
-## Archivo SIDE (Selenium IDE): *[Link](https://drive.google.com/file/d/1e6RSx94rvF6gCKYzJRgKPk1RNBq7RdxT/view?usp=sharing)
+## Archivo SIDE (Selenium IDE): *[Link](https://drive.google.com/file/d/1MTKy0jnjbzdX5XjSp5Y_c9knUdiH_S2v/view?usp=sharing)
